@@ -3,3 +3,8 @@
 
 ---
 孩子写着玩的演示用demo
+
+---
+
+### 许可协议
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）发布。
